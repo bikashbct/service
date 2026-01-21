@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=my_project
+POSTGRES_USER=cujsitFilKlUqcFtXiuInlfDpTOPUkCk
+POSTGRES_PASSWORD=Mn5VaHsXxSVAhCVVeKHSzBv1bNQ5J7plujlLqM7x4yVoMJf2na6LusxAMgC5SsEP
